@@ -1,4 +1,4 @@
-# PokeRadar Network Plan
+# PokeRadar Network
 
 ## VirtualBox Network Config
 Adapter 1 - NAT for outbound internet access for data retrieval later
@@ -7,7 +7,7 @@ Lab subnet - 192.168.50.0/24
 No Default Gateway configured on private adapter
 
 ## VMs
-PokeRadar Oak HQ - 192.168.50.0/24 on enp0s8
+PokeRadar Oak HQ - 192.168.50.10/24 on enp0s8
 PokeRadar Viridian - 192.168.50.11/24 on enp0s8
 
 ## Validating connection between the machines
@@ -22,6 +22,12 @@ Successfully administered Virdian from Oak and verified identity
 ran ping to establish external IP reachability
 ran getent ahostsv4 pokeapi.co to test hostname resolution
 then tested HTTPS API requestion using curl and options and it was successful
+
+## Github and Git Progress
+Connected a local Git Repo on Oak
+Configured author and email for Github
+Added public key to GitHub
+Successfully pushed first documentation to Github
 
 ## Challenges faced and changes made
 set hostnames to identify machines in terminal
